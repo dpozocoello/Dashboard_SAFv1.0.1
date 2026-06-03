@@ -2,7 +2,6 @@
   "name": "dashboard_safv1.0.1",
   "version": "1.0.0",
   "description": "Dashboard MAATE-SAF: Sistema de Trazabilidad Forestal",
-  "type": "module",
   "scripts": {
     "dev": "concurrently -n SERVER,CLIENT -c cyan,green \"node server/index.js\" \"vite\"",
     "server": "node server/index.js",
@@ -11,11 +10,12 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "cors": "^2.8.5",
-    "express": "^4.19.2",
+    "cors": "^2.8.6",
+    "express": "^4.22.2",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.300.0",
-    "pg": "^8.11.5",
+    "pg": "^8.21.0",
+    "playwright": "^1.60.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-leaflet": "^4.2.1",
@@ -25,8 +25,21 @@
     "@vitejs/plugin-react": "^4.3.1",
     "autoprefixer": "^10.4.14",
     "concurrently": "^8.2.2",
+    "nodemon": "^3.1.14",
     "postcss": "^8.4.24",
     "tailwindcss": "^3.3.2",
     "vite": "^5.4.8"
-  }
+  },
+  "main": "postcss.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dpozocoello/Dashboard_SAFv1.0.1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dpozocoello/Dashboard_SAFv1.0.1/issues"
+  },
+  "homepage": "https://github.com/dpozocoello/Dashboard_SAFv1.0.1#readme"
 }
